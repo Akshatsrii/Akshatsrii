@@ -24,6 +24,8 @@
       "items": [
         "Node.js",
         "Express.js",
+        "NestJS",
+        "Fastify",
         "REST APIs",
         "Socket.IO",
         "JWT Authentication",

@@ -1,34 +1,37 @@
-<p align="center">
-  <img src="assets/generated/static/portrait-animated.svg" width="300" alt="Light monochrome vector portrait of Akshat Srivastava" /><img src="assets/generated/static/identity.svg" width="440" alt="Akshat Srivastava, Akshatsrii — Full Stack AI Engineer | Problem Solver. First, solve the problem. Then, write the code." />
-</p>
-
 <div align="center">
 
-# Hi 👋, I'm Akshat Srivastava
-### Full Stack AI Engineer | Problem Solver
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:ff6ec7&height=220&section=header&text=Akshat%20Srivastava&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20AI%20Engineer%20%7C%20Problem%20Solver&descAlignY=58&animation=fadeIn" width="100%" alt="Akshat Srivastava — Full Stack AI Engineer | Problem Solver"/>
 
-![Profile views](https://komarev.com/ghpvc/?username=Akshatsrii&label=Profile%20views&color=ff6ec7&style=flat)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF6EC7&center=true&vCenter=true&width=600&lines=Software+Developer+Intern+%40+Farfetched;Full+Stack+AI+Engineer+%7C+MERN+%26+Real-Time;416%2B+DSA+Problems+%7C+50%2B+Hackathons)](https://git.io/typing-svg)
+
+<br/>
+
+![Profile views](https://komarev.com/ghpvc/?username=Akshatsrii&label=Profile%20views&color=ff6ec7&style=for-the-badge)
 
 </div>
 
 ---
 
-<img align="right" alt="Coding" width="380" src="https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif">
+<img align="right" alt="Coding" width="380" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 
 ## 🚀 About Me
-- 🔭 Currently working as **Full Stack Engineer Intern @ Curious Team Learning**
-- 🌱 Learning **Firebase, Docker, WebRTC & System Design (LLD & HLD)**
+
+- 🔭 Currently working as **Software Developer Intern @ Farfetched**
+- 🌱 Learning **Firebase, Docker, WebRTC & System Design (LLD and HLD)**
 - 👯 Looking to collaborate on **Open Source MERN Stack Projects**
 - 🌐 Portfolio: **[protfolio-531z.vercel.app](https://protfolio-531z.vercel.app/)**
 - 💬 Ask me about **MERN Stack, Socket.IO, Real-time Applications**
-- 📫 Reach me at: **akshat.23ee495@rtu.ac.in**
+- 📫 Reach me at: **[akshat.23ee495@rtu.ac.in](mailto:akshat.23ee495@rtu.ac.in)**
 - ⚡ Fun fact: **Solved 416 DSA problems and participated in 50+ hackathons**
 
 <br clear="right"/>
 
 ---
 
-## 🌐 Connect with me:
+## 🌐 Connect with me
+
+<div align="center">
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akshat-srivastava-6105102a7)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/AkshatSriv30942)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akshatsrii)
@@ -37,52 +40,59 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-ff6ec7?style=for-the-badge&logo=vercel&logoColor=white)](https://protfolio-531z.vercel.app/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshatsrivastava1204@gmail.com)
 
----
-
-## 🛠️ Tech Stack & Tools:
-
-### Frontend
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,angular,threejs,js,ts,html,css,tailwind&theme=light)](https://skillicons.dev)
-
-### Backend
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgresql&theme=light)](https://skillicons.dev)
-
-### Languages
-[![Languages](https://skillicons.dev/icons?i=cpp,java&theme=light)](https://skillicons.dev)
-
-### Tools & Cloud
-[![Tools](https://skillicons.dev/icons?i=aws,docker,git,github,postman,figma&theme=light)](https://skillicons.dev)
+</div>
 
 ---
 
-## 💡 Skills Summary:
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+### 🎨 Frontend
+[![Frontend](https://skillicons.dev/icons?i=react,nextjs,angular,threejs,js,ts,html,css,tailwind)](https://skillicons.dev)
+
+### ⚙️ Backend
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres)](https://skillicons.dev)
+
+### 💻 Languages
+[![Languages](https://skillicons.dev/icons?i=cpp,java)](https://skillicons.dev)
+
+### ☁️ Tools & Cloud
+[![Tools](https://skillicons.dev/icons?i=aws,docker,git,github,postman,figma)](https://skillicons.dev)
+
+</div>
+
+---
+
+## 💡 Skills Summary
 
 <table>
 <tr>
-<td width="33%">
+<td width="33%" valign="top">
 
-### Frontend
+### 🎨 Frontend
 - React.js, Next.js
 - Angular, Three.js
 - JavaScript, TypeScript
 - Tailwind CSS, HTML/CSS
 
 </td>
-<td width="33%">
+<td width="33%" valign="top">
 
-### Backend
+### ⚙️ Backend
 - Node.js, Express.js
+- NestJS, Fastify
 - REST APIs, Socket.IO
-- JWT Authentication
-- WebRTC, WebSockets
+- JWT, WebRTC, WebSockets
 
 </td>
-<td width="33%">
+<td width="33%" valign="top">
 
-### Database & Tools
-- MongoDB, PostgreSQL, SQL
-- Git, GitHub, Postman
-- Docker, AWS, Firebase
+### 🗄️ Database & Tools
+- MongoDB, PostgreSQL
+- SQL
+- Git, GitHub
+- Postman
 
 </td>
 </tr>
@@ -90,13 +100,25 @@
 
 ---
 
-## 📊 GitHub Stats:
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Akshatsrii&show_icons=true&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=57606a&icon_color=ff6ec7" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Akshatsrii&hide_border=true&background=ffffff&stroke=d0d7de&ring=ff6ec7&fire=ff6ec7&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=ff6ec7&sideLabels=57606a&dates=6e7781" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Akshatsrii&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff6ec7&icon_color=ff6ec7" width="48%" alt="Akshat Srivastava's GitHub stats"/>
+<img src="https://streak-stats.demolab.com/?user=Akshatsrii&theme=tokyonight&hide_border=true&background=0d1117&ring=ff6ec7&fire=ff6ec7&currStreakLabel=ff6ec7" width="48%" alt="Akshat Srivastava's GitHub streak"/>
 
+</div>
+
+---
+
+## 🐍 My Contributions
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshatsrii/Akshatsrii/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akshatsrii/Akshatsrii/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Akshatsrii/Akshatsrii/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
 ---
@@ -106,8 +128,8 @@
 ### 💡 *"First, solve the problem. Then, write the code."*
 
 ### 📧 **Let's Connect:**
-**akshat.23ee495@rtu.ac.in**
+**[akshat.23ee495@rtu.ac.in](mailto:akshat.23ee495@rtu.ac.in)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Thanks%20for%20Visiting!&fontSize=30&fontAlignY=70&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6ec7,100:0d1117&height=100&section=footer&text=Thanks%20for%20Visiting!&fontSize=30&fontColor=ffffff&fontAlignY=70&animation=twinkling" width="100%" alt="Thanks for Visiting!"/>
 
 </div>
