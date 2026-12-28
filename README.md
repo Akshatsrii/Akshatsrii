@@ -2,8 +2,7 @@
 
 <img src="assets/banner.jpg" width="100%" alt="Akshat Srivastava — Full Stack AI Engineer | Problem Solver"/>
 
-# Hi 👋, I'm Akshat Srivastava
-### Full Stack AI Engineer | Problem Solver
+<br/>
 
 ![Profile views](https://komarev.com/ghpvc/?username=Akshatsrii&label=Profile%20views&color=ff6ec7&style=flat)
 
