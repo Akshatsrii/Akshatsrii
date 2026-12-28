@@ -31,14 +31,14 @@ ROW_COUNT = 64
 ROW_DURATION_SECONDS = ANIMATION_DURATION_SECONDS / ROW_COUNT  # Exact: 0.078125s
 
 TONAL_LAYERS: tuple[tuple[str, str], ...] = (
-    ("portrait-shadow", "#505050"),
-    ("portrait-midtone", "#A0A0A0"),
-    ("portrait-highlight", "#E8E8E8"),
+    ("portrait-shadow", "#D0D7DE"),
+    ("portrait-midtone", "#6E7781"),
+    ("portrait-highlight", "#1F2328"),
 )
 
-PORTRAIT_TITLE = "Manish Patel — monochrome vector portrait"
+PORTRAIT_TITLE = "Akshat Srivastava — light monochrome vector portrait"
 PORTRAIT_DESC = (
-    "Four-tone vector portrait of Manish Patel on a charcoal background "
+    "Four-tone light-theme vector portrait of Akshat Srivastava "
     "with a five-second terminal-style right-to-left row reveal."
 )
 

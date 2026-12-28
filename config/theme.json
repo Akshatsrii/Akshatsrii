@@ -1,24 +1,23 @@
 {
   "schema_version": 1,
-  "status": "draft",
+  "status": "light_theme",
   "portrait": {
-    "locked": true,
+    "locked": false,
     "source_path": "assets/source/portrait.svg",
     "expected_width": 1122,
     "expected_height": 1402,
     "view_box": "0 0 1122 1402",
-    "expected_bytes": 67195,
     "palette": {
-      "base": "#181818",
-      "shadows": "#505050",
-      "midtones": "#A0A0A0",
-      "highlights": "#E8E8E8"
+      "base": "#F6F8FA",
+      "shadows": "#D0D7DE",
+      "midtones": "#6E7781",
+      "highlights": "#1F2328"
     },
     "draw_order": [
-      "#181818",
-      "#505050",
-      "#A0A0A0",
-      "#E8E8E8"
+      "#F6F8FA",
+      "#D0D7DE",
+      "#6E7781",
+      "#1F2328"
     ],
     "display": {
       "desktop_width_px": 320,
@@ -45,8 +44,8 @@
       "canvas": "#FFFFFF",
       "surface": "#F6F8FA",
       "border": "#D0D7DE",
-      "text_primary": "#181818",
-      "text_secondary": "#505050",
+      "text_primary": "#1F2328",
+      "text_secondary": "#57606A",
       "text_muted": "#6E7781",
       "intensity": [
         "#EBEDF0",
@@ -76,19 +75,19 @@
     "border_radius_px": 6
   },
   "identity": {
-    "status": "jetbrains_mono_embedded",
+    "status": "light_theme_jetbrains_mono",
     "width_px": 440,
     "height_px": 400,
     "padding_x_px": 28,
-    "background": "#181818",
-    "text_primary": "#E8E8E8",
-    "text_secondary": "#A0A0A0",
-    "divider": "#505050",
+    "background": "#FFFFFF",
+    "text_primary": "#1F2328",
+    "text_secondary": "#57606A",
+    "divider": "#D0D7DE",
     "font_sizes": {
-      "primary_name_px": 40,
-      "secondary_name_px": 22,
-      "focus_px": 18,
-      "tagline_px": 18
+      "primary_name_px": 34,
+      "secondary_name_px": 20,
+      "focus_px": 16,
+      "tagline_px": 15
     },
     "duration_seconds": 5
   }

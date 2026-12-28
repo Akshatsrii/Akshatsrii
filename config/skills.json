@@ -1,63 +1,50 @@
 {
   "schema_version": 1,
-  "status": "curated_from_engineer_mode",
-  "note": "Broad summary categories derived from owner-supplied ENGINEER_MODE.md. Full skill catalogue lives on the portfolio. No numerical proficiency scores.",
+  "status": "active",
+  "note": "Skills summary categories for Akshat Srivastava.",
   "categories": [
     {
-      "id": "ai-ml",
-      "label": "AI & ML",
+      "id": "frontend",
+      "label": "Frontend",
       "items": [
-        "RAG",
-        "Agentic AI",
-        "LangChain",
-        "Pandas",
-        "NumPy",
-        "Scikit-learn",
-        "TensorFlow",
-        "Keras"
-      ],
-      "status": "approved"
-    },
-    {
-      "id": "fullstack-mobile",
-      "label": "Full-Stack & Mobile",
-      "items": [
-        "React",
+        "React.js",
         "Next.js",
+        "Angular",
+        "Three.js",
+        "JavaScript",
         "TypeScript",
+        "Tailwind CSS",
+        "HTML/CSS"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "backend",
+      "label": "Backend",
+      "items": [
         "Node.js",
-        "FastAPI",
-        "Fastify",
-        "Flask",
-        "Flutter"
+        "Express.js",
+        "REST APIs",
+        "Socket.IO",
+        "JWT Authentication",
+        "WebRTC",
+        "WebSockets"
       ],
       "status": "approved"
     },
     {
-      "id": "databases-platforms",
-      "label": "Databases & Platforms",
+      "id": "database-tools",
+      "label": "Database & Tools",
       "items": [
-        "PostgreSQL",
-        "MySQL",
         "MongoDB",
-        "Firestore",
-        "Supabase",
-        "Firebase"
-      ],
-      "status": "approved"
-    },
-    {
-      "id": "core-tooling",
-      "label": "Core & Tooling",
-      "items": [
-        "Python",
-        "C++",
+        "PostgreSQL",
         "SQL",
         "Git",
         "GitHub",
-        "Vercel",
-        "Render",
-        "Jupyter"
+        "Postman",
+        "Docker",
+        "AWS",
+        "Firebase"
       ],
       "status": "approved"
     }

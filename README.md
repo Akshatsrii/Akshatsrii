@@ -1,110 +1,113 @@
 <p align="center">
-  <img src="assets/generated/static/portrait-animated.svg" width="320" alt="Monochrome vector portrait of Manish Patel" /><img src="assets/generated/static/identity.svg" width="440" alt="Manish Patel, Osctoss — Computer Science, AI and Software Engineering. Rather None Than One." />
+  <img src="assets/generated/static/portrait-animated.svg" width="300" alt="Light monochrome vector portrait of Akshat Srivastava" /><img src="assets/generated/static/identity.svg" width="440" alt="Akshat Srivastava, Akshatsrii — Full Stack AI Engineer | Problem Solver. First, solve the problem. Then, write the code." />
 </p>
 
-## Activity
+<div align="center">
 
-<p align="center">
-  <img src="assets/generated/dynamic/stats.svg" width="760" alt="Summary of GitHub-reported contributions, eligible public non-fork repositories, and active days over the last 365 completed UTC days" />
-</p>
+# Hi 👋, I'm Akshat Srivastava
+### Full Stack AI Engineer | Problem Solver
 
-<p align="center">
-  <img src="assets/generated/dynamic/contributions.svg" width="760" alt="ASCII-style contribution calendar covering the last 365 completed UTC days" />
-</p>
+![Profile views](https://komarev.com/ghpvc/?username=Akshatsrii&label=Profile%20views&color=ff6ec7&style=flat)
 
-<p align="center">
-  <img src="assets/generated/dynamic/languages.svg" width="760" alt="Detected language and file-type presence across eligible public non-fork repositories" />
-</p>
+</div>
 
-Contributions and active days reflect GitHub-reported activity over the last 365 completed UTC days (including anonymized private counts where publicly visible). Repository and language metrics cover owned public non-fork repositories, excluding this profile repository and including archived projects; language presence counts overlap. See [Metrics and data scope](docs/metrics.md).
+---
 
-## About
+<img align="right" alt="Coding" width="380" src="https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif">
 
-I'm a Computer Science undergraduate with a strong interest in AI, software engineering, and systems thinking.
+## 🚀 About Me
+- 🔭 Currently working as **Full Stack Engineer Intern @ Curious Team Learning**
+- 🌱 Learning **Firebase, Docker, WebRTC & System Design (LLD & HLD)**
+- 👯 Looking to collaborate on **Open Source MERN Stack Projects**
+- 🌐 Portfolio: **[protfolio-531z.vercel.app](https://protfolio-531z.vercel.app/)**
+- 💬 Ask me about **MERN Stack, Socket.IO, Real-time Applications**
+- 📫 Reach me at: **akshat.23ee495@rtu.ac.in**
+- ⚡ Fun fact: **Solved 416 DSA problems and participated in 50+ hackathons**
 
-I believe the effectiveness of an AI system is not determined by the model alone, but by how its components work together. Data, context, memory, retrieval, tools, and decision-making mechanisms collectively shape the intelligence of a system. My interest lies in understanding and designing these interactions to build reliable and practical AI solutions.
+<br clear="right"/>
 
-I approach engineering from a broader perspective, focusing not only on individual components but also on their relationships, architecture, and contribution to the overall system.
+---
 
-For me, engineering is not just about making things work. It is about understanding why they work, where they fail, and how they can be improved.
+## 🌐 Connect with me:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akshat-srivastava-6105102a7)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/AkshatSriv30942)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akshatsrii)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/akshattsrivastavaa)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Akshatsrivastava007)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ff6ec7?style=for-the-badge&logo=vercel&logoColor=white)](https://protfolio-531z.vercel.app/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshatsrivastava1204@gmail.com)
 
-## Engineering Philosophy
+---
 
-<p align="center">
-  <img src="assets/generated/static/engineering-philosophy.svg" width="760" alt="Five-step systems approach: Problem, System, Architecture, Implementation, and Evaluation, with a continuous evaluation feedback loop back to Problem" />
-</p>
+## 🛠️ Tech Stack & Tools:
 
-## Current Focus
+### Frontend
+[![Frontend](https://skillicons.dev/icons?i=react,nextjs,angular,threejs,js,ts,html,css,tailwind&theme=light)](https://skillicons.dev)
 
-- **AI Systems Engineering** — LLM architectures, retrieval, agents and intelligent workflows.
-- **Systems Thinking & Architecture** — Component relationships, scalability, reliability and engineering trade-offs.
-- **Machine Learning** — Model development, evaluation and intelligent decision systems.
-- **Computer Science Fundamentals** — Algorithms, operating systems, databases and computational foundations.
+### Backend
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgresql&theme=light)](https://skillicons.dev)
 
-## Selected Projects
+### Languages
+[![Languages](https://skillicons.dev/icons?i=cpp,java&theme=light)](https://skillicons.dev)
 
-1. **[Portfolio AI Assistant](https://osctoss.vercel.app/)** — Conversational assistant for exploring projects and engineering background (available via Ask AI on the portfolio).<br>
-   `Python` · `FastAPI` · `Uvicorn` · `JSON` · `gpt-oss-20b`
+### Tools & Cloud
+[![Tools](https://skillicons.dev/icons?i=aws,docker,git,github,postman,figma&theme=light)](https://skillicons.dev)
 
-2. **[Raja Mega Mart](https://www.rajamegamart.com/)** — Department store catalog with cart and WhatsApp order workflow.<br>
-   `Next.js` · `React` · `TypeScript` · `TailwindCSS` · `Supabase` · `PostgreSQL`
+---
 
-3. **[SmartAir](https://github.com/osctoss/SmartAir)** — Simulation of a ceiling fan coordinating room cooling and sending safety alerts on unusual strain.<br>
-   `React` · `TypeScript` · `TailwindCSS` · `Zustand` · `Recharts` · `Vite`
+## 💡 Skills Summary:
 
-4. **[Lumora](https://lumora-web-ivory.vercel.app)** — Building energy simulation testing automated controls to cut power use in empty rooms while keeping occupied rooms comfortable.<br>
-   `TypeScript` · `Fastify` · `React` · `PostgreSQL` · `TailwindCSS`
+<table>
+<tr>
+<td width="33%">
 
-5. **[Smart Mess Mobile Application](https://github.com/osctoss/smart_mess_app)** — Hostel dining mobile app that tracks meals in real time and helps staff manage meal allocations.<br>
-   `Flutter` · `Firebase` · `Firestore`
+### Frontend
+- React.js, Next.js
+- Angular, Three.js
+- JavaScript, TypeScript
+- Tailwind CSS, HTML/CSS
 
-## Technology Stack
+</td>
+<td width="33%">
 
-**Programming**<br>
-<img src="assets/generated/static/badges/python.svg" height="34" alt="Python" />
-<img src="assets/generated/static/badges/cpp.svg" height="34" alt="C++" />
-<img src="assets/generated/static/badges/typescript.svg" height="34" alt="TypeScript" />
+### Backend
+- Node.js, Express.js
+- REST APIs, Socket.IO
+- JWT Authentication
+- WebRTC, WebSockets
 
-**AI & Machine Learning**<br>
-<img src="assets/generated/static/badges/langchain.svg" height="34" alt="LangChain" />
-<img src="assets/generated/static/badges/tensorflow.svg" height="34" alt="TensorFlow" />
-<img src="assets/generated/static/badges/scikit-learn.svg" height="34" alt="Scikit-learn" />
+</td>
+<td width="33%">
 
-**Application Engineering**<br>
-<img src="assets/generated/static/badges/react.svg" height="34" alt="React" />
-<img src="assets/generated/static/badges/nextjs.svg" height="34" alt="Next.js" />
-<img src="assets/generated/static/badges/fastapi.svg" height="34" alt="FastAPI" />
-<img src="assets/generated/static/badges/nodejs.svg" height="34" alt="Node.js" />
-<img src="assets/generated/static/badges/flutter.svg" height="34" alt="Flutter" />
+### Database & Tools
+- MongoDB, PostgreSQL, SQL
+- Git, GitHub, Postman
+- Docker, AWS, Firebase
 
-**Databases & Developer Tools**<br>
-<img src="assets/generated/static/badges/postgresql.svg" height="34" alt="PostgreSQL" />
-<img src="assets/generated/static/badges/supabase.svg" height="34" alt="Supabase" />
-<img src="assets/generated/static/badges/firebase.svg" height="34" alt="Firebase" />
-<img src="assets/generated/static/badges/git.svg" height="34" alt="Git" />
+</td>
+</tr>
+</table>
 
-See the [engineering portfolio](https://osctoss.vercel.app/) for the complete skill catalogue.
+---
 
-## Recent Public Development
+## 📊 GitHub Stats:
 
-Recently pushed public repositories, ordered by last push.
-Additional development takes place in private repositories and is reflected in the contribution statistics where available.
+<div align="center">
 
-<!-- RECENT_DEVELOPMENT:START -->
-- [smart\_mess\_app](https://github.com/osctoss/smart_mess_app) · Dart · 2026-10-31
-- [Lumora](https://github.com/osctoss/Lumora) · TypeScript · 2026-10-31
-- [SmartAir](https://github.com/osctoss/SmartAir) · TypeScript · 2026-10-30
-<!-- RECENT_DEVELOPMENT:END -->
+<img src="https://github-readme-stats.vercel.app/api?username=Akshatsrii&show_icons=true&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=57606a&icon_color=ff6ec7" width="48%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Akshatsrii&hide_border=true&background=ffffff&stroke=d0d7de&ring=ff6ec7&fire=ff6ec7&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=ff6ec7&sideLabels=57606a&dates=6e7781" width="48%"/>
 
-## How This Profile Works
+</div>
 
-<p align="center">
-  <img src="assets/generated/static/profile-architecture.svg" width="760" alt="Five-stage self-generating profile pipeline: GitHub Actions, GitHub GraphQL API, Python Processing, Custom SVG Generator, and GitHub README" />
-</p>
+---
 
-See [Architecture](docs/architecture.md), [Metrics and data scope](docs/metrics.md), and [Operations](docs/operations.md) for pipeline details.
+<div align="center">
 
-## Links
+### 💡 *"First, solve the problem. Then, write the code."*
 
-- **Portfolio:** [osctoss.vercel.app](https://osctoss.vercel.app/)
-- **Documentation:** [Architecture](docs/architecture.md) · [Metrics and data scope](docs/metrics.md) · [Operations](docs/operations.md) · [Credits](CREDITS.md)
+### 📧 **Let's Connect:**
+**akshat.23ee495@rtu.ac.in**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Thanks%20for%20Visiting!&fontSize=30&fontAlignY=70&animation=twinkling" width="100%"/>
+
+</div>

@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "status": "approved_h1",
-  "note": "Areas of active exploration and engineering focus. Manually curated, not inferred from repository metrics.",
+  "status": "active",
+  "note": "Areas of active engineering focus for Akshat Srivastava.",
   "items": [
     {
-      "id": "ai-systems-engineering",
-      "title": "AI Systems Engineering",
-      "description": "LLM architectures, retrieval, agents and intelligent workflows."
+      "id": "full-stack-mern",
+      "title": "Full Stack Engineering",
+      "description": "React.js, Next.js, Angular, Three.js, Node.js, Express.js & MongoDB."
     },
     {
-      "id": "systems-thinking-architecture",
-      "title": "Systems Thinking & Architecture",
-      "description": "Component relationships, scalability, reliability and engineering trade-offs."
+      "id": "realtime-systems",
+      "title": "Real-time Applications",
+      "description": "Socket.IO, WebSockets, WebRTC and low-latency event-driven backends."
     },
     {
-      "id": "machine-learning",
-      "title": "Machine Learning",
-      "description": "Model development, evaluation and intelligent decision systems."
+      "id": "system-design-cloud",
+      "title": "System Design & Cloud",
+      "description": "LLD & HLD architecture, Docker, AWS, Firebase, JWT & REST APIs."
     },
     {
-      "id": "computer-science-fundamentals",
-      "title": "Computer Science Fundamentals",
-      "description": "Algorithms, operating systems, databases and computational foundations."
+      "id": "dsa-problem-solving",
+      "title": "Problem Solving & Hackathons",
+      "description": "416+ DSA problems solved in C++ & Java and 50+ hackathons participated."
     }
   ]
 }

@@ -32,10 +32,10 @@ CHAR_ADVANCE_EM = Decimal("0.60")  # JetBrains Mono exact advance ratio
 CLIP_LEFT_PAD = 4
 CLIP_SAFE_MAX_WIDTH = 408  # Panel 440px - 24px clip x - 8px right margin
 
-IDENTITY_TITLE = "Manish Patel — Osctoss"
+IDENTITY_TITLE = "Akshat Srivastava — Akshatsrii"
 IDENTITY_DESC = (
-    "Engineering identity panel for Manish Patel (Osctoss): "
-    "Computer Science, AI and Software Engineering. Rather None Than One."
+    "Light-theme engineering identity panel for Akshat Srivastava (Akshatsrii): "
+    "Full Stack AI Engineer | Problem Solver. First, solve the problem. Then, write the code."
 )
 
 REDUCED_MOTION_CSS = (

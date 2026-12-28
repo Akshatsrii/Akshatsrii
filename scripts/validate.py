@@ -17,19 +17,18 @@ SVG_NS = "http://www.w3.org/2000/svg"
 HEX_COLOR_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
 
 EXPECTED_IDENTITY = {
-    "primary_name": "Manish Patel",
-    "secondary_name": "Osctoss",
-    "tagline": "Rather None Than One",
-    "github_username": "osctoss",
-    "repository": "osctoss/osctoss",
+    "primary_name": "Akshat Srivastava",
+    "secondary_name": "Akshatsrii",
+    "tagline": "First, solve the problem. Then, write the code.",
+    "github_username": "Akshatsrii",
+    "repository": "Akshatsrii/Akshatsrii",
 }
 
 EXPECTED_PORTRAIT = {
     "width": "1122",
     "height": "1402",
     "viewBox": "0 0 1122 1402",
-    "bytes": 67195,
-    "draw_order": ["#181818", "#505050", "#A0A0A0", "#E8E8E8"],
+    "draw_order": ["#F6F8FA", "#D0D7DE", "#6E7781", "#1F2328"],
 }
 
 FORBIDDEN_TERMS = (

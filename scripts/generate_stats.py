@@ -35,32 +35,32 @@ from scripts.validate import ValidationReport, validate_dynamic_svg
 
 FONT_FAMILY = "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
 
-# Fixed monochrome palette matching the approved Phase 02/03 hero.
-BG_CHARCOAL = "#181818"
-BORDER_SUBTLE = "#30363D"
-TRACK_BG = "#262626"
-TEXT_PRIMARY = "#E8E8E8"
-TEXT_SECONDARY = "#A0A0A0"
-TEXT_MUTED = "#737373"
+# Light monochrome palette matching the light-theme profile hero.
+BG_CHARCOAL = "#FFFFFF"
+BORDER_SUBTLE = "#D0D7DE"
+TRACK_BG = "#EBEDF0"
+TEXT_PRIMARY = "#1F2328"
+TEXT_SECONDARY = "#57606A"
+TEXT_MUTED = "#6E7781"
 
-# Fixed ASCII intensity bins (stable across refreshes; zero clearly legible on #181818).
+# Fixed ASCII intensity bins for light background (#FFFFFF).
 INTENSITY_BINS: tuple[tuple[int, int | None, str, str, str], ...] = (
-    (0, 0, "\u00b7", "#707070", "0"),
-    (1, 2, ":", "#8C8C8C", "1-2"),
-    (3, 5, "+", "#A8A8A8", "3-5"),
-    (6, 9, "*", "#C8C8C8", "6-9"),
-    (10, None, "#", "#E8E8E8", "10+"),
+    (0, 0, "\u00b7", "#D0D7DE", "0"),
+    (1, 2, ":", "#9DA7B3", "1-2"),
+    (3, 5, "+", "#6E7781", "3-5"),
+    (6, 9, "*", "#424A53", "6-9"),
+    (10, None, "#", "#1F2328", "10+"),
 )
 
 LANGUAGE_BAR_COLORS = (
-    "#E8E8E8",
-    "#D0D0D0",
-    "#B8B8B8",
-    "#A0A0A0",
-    "#8C8C8C",
-    "#787878",
-    "#666666",
-    "#585858",
+    "#1F2328",
+    "#32383F",
+    "#424A53",
+    "#57606A",
+    "#6E7781",
+    "#8C959F",
+    "#AFB8C1",
+    "#D0D7DE",
 )
 
 MONTH_ABBR = ("", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
